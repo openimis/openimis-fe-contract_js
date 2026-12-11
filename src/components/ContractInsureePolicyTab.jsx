@@ -1,6 +1,5 @@
 import React, { Component } from "react";
-import { Tab } from "@mui/material";
-import { formatMessage, PublishedComponent } from "@openimis/fe-core";
+import { formatMessage, PublishedComponent, Tab } from "@openimis/fe-core";
 import {
     CONTRACTINSUREEPOLICY_TAB_VALUE,
     RIGHT_INSUREEPOLICY_SEARCH,
@@ -38,7 +37,7 @@ class ContractInsureePolicyTabPanel extends Component {
                 RIGHT_PORTALINSUREEPOLICY_SEARCH
             ].some(right => rights.includes(right)) && (
                 <PublishedComponent
-                    pubRef="policyHolder.TabPanel"
+                    pubRef="core.TabPanel"
                     module="contract"
                     index={CONTRACTINSUREEPOLICY_TAB_VALUE}
                     value={value}
